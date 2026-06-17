@@ -1,0 +1,16 @@
+# Core dependencies for Cozy-Spark
+
+# Binary analysis framework
+angr>=9.0.0
+
+# SMT solver
+z3-solver>=4.0.0
+
+# ELF/DWARF parsing
+pyelftools>=0.29
+
+# Type hints and data classes
+typing-extensions>=4.0.0
+
+# For better error handling
+colorama>=0.4.0
