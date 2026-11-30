@@ -5,6 +5,21 @@
 
 **Cozy-Spark** is a framework for verifying automated translations from C to Ada SPARK using comparative symbolic execution. Inspired by the 2026 paper *"Finding a Crab in the C: Assured Translation via Comparative Symbolic Execution,"* this tool performs dual symbolic execution of C and Ada SPARK binaries to detect semantic differences and generate counterexamples.
 
+## Contents
+
+- [🎯 Overview](#-overview)
+- [🏗️ Architecture](#️-architecture)
+- [🚀 Quick Start](#-quick-start)
+- [📋 Usage](#-usage)
+- [🔧 SPARK ABI Handling](#-spark-abi-handling)
+- [⚙️ Compiler Constraints](#️-compiler-constraints)
+- [📊 Output Interpretation](#-output-interpretation)
+- [🔍 Implementation Details](#-implementation-details)
+- [📚 Related Work](#-related-work)
+- [🤝 Contributing](#-contributing)
+- [📄 License](#-license)
+- [🙏 Acknowledgments](#-acknowledgments)
+
 ## 🎯 Overview
 
 The framework addresses the challenge of verifying that automated translations from C to Ada SPARK preserve semantic equivalence. Unlike traditional testing approaches that can only check specific inputs, Cozy-Spark uses symbolic execution to explore all possible inputs and prove equivalence or find counterexamples.
